@@ -1,6 +1,8 @@
 const Menu = () => {
     return (
-        <div>Menu</div>
+        <>
+        <p>Menu</p>
+        </>
     )
 }
 

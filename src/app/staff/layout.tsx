@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import Navbar from "@/src/components/navbar";
 
 type Role = "owner" | "staff" | "customer";
@@ -16,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [user, setUser] = useState<DataUser | null>(null);
-
+  const router = useRouter()
   useEffect(() => {
     const storedUser = localStorage.getItem("dataUser");
 
@@ -25,17 +26,21 @@ export default function RootLayout({
         setUser(JSON.parse(storedUser));
       } catch {
         localStorage.removeItem("dataUser");
+        router.push('/customer')
       }
     }
+    // else router.push('/customer')
   }, []);
 
   return (
-    <>
+    <div className="flex min-h-dvh flex-col bg-main text-white">
       <Navbar
         isLogin={user?.isLogin ?? false}
         role={user?.role ?? "customer"}
-          />
-      {children}
-    </>
+      />
+      <main className="flex-1">
+        {children}
+      </main>
+    </div>
   );
 }
