@@ -35,7 +35,7 @@ const Navbar = ({ isLogin, role }: Access) => {
             key={item.name}
             href={item.href}
             animate={{
-                color: isActive ? "var(--main)" : "#171717",
+                color: isActive ? "var(--custombrown)" : "var(--secondary)",
                 backgroundColor: isActive ? "#ffffff" : "rgba(255,255,255,0)",
             }}
             transition={{
@@ -52,7 +52,13 @@ const Navbar = ({ isLogin, role }: Access) => {
     return (
         <>
             <header className="sticky top-0 z-50 grid h-20 w-full items-center bg-white font-bold grid-cols-5">
-                <span className="bg-black text-white py-1 px-3 rounded w-fit mx-2">Logo</span>
+                <span
+                    role="img"
+                    aria-label="Coffee Shop"
+                    className="mx-2 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-custombrown text-lg text-white"
+                >
+                    ☕
+                </span>
                 <nav aria-label="Primary navigation" className="col-span-4 grid grid-cols-3">
                     {renderLinks()}
                 </nav>

@@ -3,13 +3,17 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --main: #A86F45
+  --main: #faf8f5 ;
+  --secondary :#35271f ;
+  --custombrown : #a86f45;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-main : var(--main);
+  --color-secondary : var(--secondary);
+  --color-custombrown : var(--custombrown);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

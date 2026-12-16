@@ -33,7 +33,8 @@ export default function RootLayout({
   }, []);
 
   return (
-    <div className="flex min-h-dvh flex-col bg-main text-white">
+    <div className="flex min-h-dvh flex-col bg-main text-secondary">
+      {/* Nanti Disini Kasih Validasi Visibility Navbar pake Decrypted Data dari Hasil Login */}
       <Navbar
         isLogin={user?.isLogin ?? false}
         role={user?.role ?? "customer"}
