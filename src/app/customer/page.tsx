@@ -132,7 +132,7 @@ export default function CustomerPage() {
               Find your new favorite
             </h1>
             <p className="mt-2 max-w-xl text-sm leading-6 text-[#81766e]">
-              Good coffee, little treats, and a moment just for youu.
+              Good coffee, little treats, and a moment just for you.
             </p>
           </div>
           <button
