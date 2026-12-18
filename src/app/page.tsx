@@ -14,15 +14,19 @@ export default function LoginPage() {
   };
 
   return (
-    <main className="flex min-h-dvh items-center justify-center bg-main px-5 py-10 text-secondary">
-      <div className="w-full max-w-md">
+    <main className="flex min-h-dvh items-center justify-center bg-main px-5 py-10 text-secondary"> {/*The Main container have minimum 100% dvh (dynamic viewport height,so its minimum full screen) and its children have centered item both vertical and horizontal*/}
+      {/*Main Children div will have 100% of the parent width as its width with maximum w-md (448px) */}
+      <div className="w-full max-w-md"> 
         <div className="mb-7 text-center">
           <div
             aria-hidden="true"
+            // mx Auto means margin x/horizontal auto (produce centered items based on margin left and right)
+            // the logo have exact width and height of 14 units/3.5 rem , rounded means border radius with size 2xl (16px)
             className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-custombrown text-2xl shadow-lg shadow-custombrown/20"
           >
             ☕
           </div>
+          {/* Tracing means letter spacing between character so it becomes C  O  F   F  E   E instead of Coffee */}
           <p className="mt-4 text-xs font-bold tracking-[0.2em] text-custombrown">
             COFFEE SHOP
           </p>
@@ -30,15 +34,18 @@ export default function LoginPage() {
 
         <section className="rounded-3xl border border-[#eee6df] bg-white p-6 shadow-[0_20px_60px_-32px_rgba(53,39,31,0.28)] sm:p-9">
           <div className="mb-7">
+          {/* Tracking Tight is the opposite of tracking-[0.2em]*/}
             <h1 className="font-heading text-3xl font-semibold tracking-tight">
               Welcome back
             </h1>
+            {/* leading for define line height */}
             <p className="mt-2 text-sm leading-6 text-[#81766e]">
               Sign in with your username and password to continue.
             </p>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-5">
+            {/*Display Block take the full available width of the parent , so it stack vertically though */}
             <label className="block text-sm font-medium">
               Username
               <input
@@ -77,6 +84,7 @@ export default function LoginPage() {
                   onClick={() => setShowPassword((visible) => !visible)}
                   aria-label={showPassword ? "Hide password" : "Show password"}
                   aria-pressed={showPassword}
+                  // inset set top and bottom to 0
                   className="absolute inset-y-0 right-0 flex w-12 items-center justify-center rounded-r-xl text-[#81766e] hover:text-secondary focus-visible:outline-2 focus-visible:outline-custombrown"
                 >
                   {showPassword ? (

@@ -32,6 +32,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${heading.variable} h-full antialiased`}
     >
       {/* <QRCode value="https://vickri-fahrurozi-pwa-coffeeshop-fe.vercel.app/customer"/> */}
+      {/* Code Note (I Wrote it By My Self)
+
+      minimum height must be minimum 100% of parents height (which is h-full) , Display should be flex with column orientation , in screen md (>= 768px) , there is 20& margin x and padding x 4 units (4*0.25 = 1 rem)
+      
+      */}
       <body className="min-h-full flex flex-col md:mx-[20%] md:px-4">{children}</body>
     </html>
   );

@@ -112,7 +112,6 @@ export default function StatisticsPage() {
       ),
     [dateFrom, dateTo],
   );
-
   const totalSales = selectedSales.reduce((total, day) => total + day.sales, 0);
 
   const bestSellingProducts = useMemo(
@@ -288,7 +287,6 @@ export default function StatisticsPage() {
             <ChartEmptyState />
           )}
         </section>
-
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
           <section className="rounded-2xl border border-[#eee6df] bg-white p-4 sm:p-6">
             <div className="mb-5">
@@ -418,7 +416,7 @@ export default function StatisticsPage() {
                       <span className="min-w-0 truncate text-[#746960]">
                         {entry.category}
                       </span>
-                      <span className="ml-auto font-semibold">
+                      <span className="font-semibold">
                         {totalSales > 0
                           ? `${Math.round((entry.sales / totalSales) * 100)}%`
                           : "0%"}

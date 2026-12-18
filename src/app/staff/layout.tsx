@@ -33,6 +33,7 @@ export default function RootLayout({
   }, []);
 
   return (
+    // min-h-dvh makes the element cover 100% of dynamic view port while flex-col makes it stack vertical
     <div className="flex min-h-dvh flex-col bg-main text-secondary">
       {/* Nanti Disini Kasih Validasi Visibility Navbar pake Decrypted Data dari Hasil Login */}
       <Navbar
